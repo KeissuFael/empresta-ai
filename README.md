@@ -1,1 +1,1 @@
-# empresta-ai
+# emprestaAi
